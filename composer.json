@@ -1,13 +1,12 @@
 {
-    "name": "blackfox/blackfox",
+    "name": "chrisdfr/blackfox",
     "description": "Les fichiers de base pour le framework Blackfox",
     "keywords": ["blackfox", "framework"],
     "type": "project",
     "require": {
-        "php": "^8.2",
         "blackfox/framework": "^1.4"
     },
-    "license": "MIT",
+    "license": "LGPL-2.1-or-later",
     "autoload": {
         "psr-4": {
             "App\\": "src/App/",
@@ -23,11 +22,10 @@
     "authors": [
         {
             "name": "Christophe Dufour",
-            "email": "blackfox@proximus.be"
+            "email": "chrisdfr@proximus.be"
         }
     ],
     "require-dev": {
-        "symfony/var-dumper": "^7.1",
-        "fakerphp/faker": "^1.23"
+        "symfony/var-dumper": "^7.1"
     }
 }
