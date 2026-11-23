@@ -9,11 +9,11 @@
 
 namespace App\Backend\Controllers\Connection;
 
-use Blackfox\BackController;
-use Blackfox\HTTPRequest;
-use Blackfox\Config\Config;
-use Blackfox\Config\Link;
-use Blackfox\Config\Enums\AreaConfig;
+use ChrisDfr\Framework\BackController;
+use ChrisDfr\Framework\HTTPRequest;
+use ChrisDfr\Framework\Config\Config;
+use ChrisDfr\Framework\Config\Link;
+use ChrisDfr\Framework\Config\Enums\AreaConfig;
 
 class ConnectionController extends BackController
 {

@@ -9,7 +9,7 @@
 
 namespace App\Backend;
 
-use Blackfox\Application;
+use ChrisDfr\Framework\Application;
 
 class BackendApplication extends Application
 {

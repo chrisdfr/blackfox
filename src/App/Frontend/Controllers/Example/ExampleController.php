@@ -9,8 +9,8 @@
 
 namespace App\Frontend\Controllers\Example;
 
-use Blackfox\BackController;
-use Blackfox\HTTPRequest;
+use ChrisDfr\Framework\BackController;
+use ChrisDfr\Framework\HTTPRequest;
 
 class ExampleController extends BackController
 {

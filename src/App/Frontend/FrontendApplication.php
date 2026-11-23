@@ -9,7 +9,7 @@
 
 namespace App\Frontend;
 
-use Blackfox\Application;
+use ChrisDfr\Framework\Application;
 
 class FrontendApplication extends Application
 {
