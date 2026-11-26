@@ -26,14 +26,15 @@ class BackendApplication extends Application
 	{
 		parent::__construct($rootDir, __DIR__);
 
+		// Affichage des erreus et enregistrement dans un fichier
 		DisplayErrors::displayErrors(State::On);
 		DisplayErrors::logErrors(State::On);
 		DisplayErrors::errorLog($this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, '/log/error_log.log'));
 
+		// Fichier de configuration
 		$configFile = $this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, "/config/conf.json");
-		$linkFile = $this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, "/config/link.json");
-
 		Config::load($configFile);
+		$linkFile = $this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, "/config/link.json");
 		Link::load($linkFile);
 
 		/**
