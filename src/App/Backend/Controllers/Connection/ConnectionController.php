@@ -26,9 +26,7 @@ class ConnectionController extends BackController
      * @return void
      */
     public function executeIndex(HTTPRequest $request): void
-    {
-        $config = Config::get(AreaConfig::Backend);
-        
+    {        
         if($request->formIsSubmit()) {
             $username = $request->getFromPost("user");
             $password = $request->getFromPost("password");
@@ -38,9 +36,9 @@ class ConnectionController extends BackController
                 'password' => $password
             );
 
-            if($config['admin'] == $username && password_verify($password, $config['password'])) {
+            if(Config::$vars['backend']['admin'] == $username && password_verify($password, Config::$vars['backend']['password'])) {
                 $this->app->user()->setAuthenticated(true);
-                $this->app->httpResponse()->redirect(Link::get('adminArea'));
+                $this->app->httpResponse()->redirect(Link::$vars['adminArea']);
             }
             else {
                 $this->view->setData(["error" => true]);
