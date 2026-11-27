@@ -41,7 +41,7 @@ class FrontendApplication extends Application
 
 		// Dans quel envirennement sommes nous ?
 		if(Config::$setting['global']['environment'] == "prod") {
-			DisplayErrors::displayErrors(State::Off);
+			$this->errorsHandler->displayErrors(State::Off);
 			$this->errorsHandler->view = "unknownError";
 		}
 		else {
