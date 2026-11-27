@@ -15,7 +15,6 @@ use ChrisDfr\Framework\Config\Link;
 //use ChrisDfr\Framework\Factories\DBFactory;
 //use ChrisDfr\Framework\Factories\Enums\DatabaseAPI;
 use ChrisDfr\Framework\Handlers\Enums\State;
-use ChrisDfr\Framework\Handlers\DisplayErrors;
 
 class FrontendApplication extends Application
 {
@@ -27,23 +26,37 @@ class FrontendApplication extends Application
 		parent::__construct($rootDir, __DIR__);
 
 		// Affichage des erreus et enregistrement dans un fichier
-		DisplayErrors::displayErrors(State::On);
-		DisplayErrors::logErrors(State::On);
-		DisplayErrors::errorLog($this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, '/log/error_log.log'));
+		$this->errorsHandler->displayErrors(State::On);
+		$this->errorsHandler->logErrors(State::On);
+		$this->errorsHandler->errorLog($this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, '/log/error_log.log'));
 
-		// Fichier de configuration
+		// Chargement des fichiers de configuration
 		$configFile = $this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, "/config/conf.json");
 		Config::load($configFile);
 		$linkFile = $this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, "/config/link.json");
 		Link::load($linkFile);
 
+		// Enregistrement des exceptions dans un fichier
+		$this->errorsHandler->filename = $this->rootDir . str_replace('/', DIRECTORY_SEPARATOR, "/log/errors.log");
+
+		// Dans quel envirennement sommes nous ?
+		if(Config::$setting['global']['environment'] == "prod") {
+			DisplayErrors::displayErrors(State::Off);
+			$this->errorsHandler->view = "unknownError";
+		}
+		else {
+			$this->errorsHandler->view = "detectedError";
+		}
+
+		$this->errorsHandler->setExceptionHandler();
+		
 		/**
 		 * Si on doit se connecter à une base de données
 		 */
-		//$this->dbFactory = new DBFactory(DatabaseAPI::from(Config::$vars['database']['api']),
-		//													Config::$vars['database']['dbname'], 
-		//													Config::$vars['database']['username'],
-		//													Config::$vars['database']['password']);
+		//$this->dbFactory = new DBFactory(DatabaseAPI::from(Config::$setting['database']['api']),
+		//													Config::$setting['database']['dbname'], 
+		//													Config::$setting['database']['username'],
+		//													Config::$setting['database']['password']);
 	}
 
 	/**
