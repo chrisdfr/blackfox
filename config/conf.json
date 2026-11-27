@@ -5,7 +5,9 @@
         "username": "",
         "password": ""
     },
-    "global": [],
+    "global": {
+        "environment": "dev"
+    },
     "backend": {
         "admin": "admin",
         "password": "$2y$10$GMUcnMvrkUcnlodcQ6gMXeoiNMdCYizY61Mlq3uUqI7rX9CnMIIPa"
