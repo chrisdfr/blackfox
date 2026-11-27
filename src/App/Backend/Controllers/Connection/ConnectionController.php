@@ -36,9 +36,9 @@ class ConnectionController extends BackController
                 'password' => $password
             );
 
-            if(Config::$vars['backend']['admin'] == $username && password_verify($password, Config::$vars['backend']['password'])) {
+            if(Config::$setting['backend']['admin'] == $username && password_verify($password, Config::$setting['backend']['password'])) {
                 $this->app->user()->setAuthenticated(true);
-                $this->app->httpResponse()->redirect(Link::$vars['adminArea']);
+                $this->app->httpResponse()->redirect(Link::$setting['adminArea']);
             }
             else {
                 $this->view->setData(["error" => true]);

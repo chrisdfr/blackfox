@@ -37,7 +37,7 @@ class ExampleController extends BackController
     protected function executeLogout(HTTPRequest $request): void
     {
         $this->app()->user()->destroy();
-        $this->app()->httpResponse()->redirect(Link::$vars['index']);
+        $this->app()->httpResponse()->redirect(Link::$setting['index']);
     }
 
 }
