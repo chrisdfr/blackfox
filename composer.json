@@ -3,9 +3,6 @@
     "description": "Les fichiers de base pour le framework Blackfox",
     "keywords": ["blackfox", "framework"],
     "type": "project",
-    "require": {
-        "blackfox/framework": "^1.4"
-    },
     "license": "LGPL-2.1-or-later",
     "autoload": {
         "psr-4": {
@@ -16,7 +13,7 @@
     "scripts":{
         "post-update-cmd": [],
         "post-create-project-cmd": [
-            "Blackfox\\Scripts\\Launcher::postCreateProject"
+            "ChrisDfr\\Framework\\Scripts\\Launcher::postCreateProject"
         ]
     },
     "authors": [
@@ -27,5 +24,8 @@
     ],
     "require-dev": {
         "symfony/var-dumper": "^7.1"
+    },
+    "require": {
+        "chrisdfr/framework": "^1.5"
     }
 }

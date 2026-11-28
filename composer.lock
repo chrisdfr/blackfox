@@ -4,43 +4,43 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a58297e68ca8c9f842416dc014c15bdf",
+    "content-hash": "ed9ec969f346b69c0dd1208c486309cf",
     "packages": [
         {
-            "name": "blackfox/framework",
-            "version": "v1.4.8",
+            "name": "chrisdfr/framework",
+            "version": "v1.5.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/BlackFoxFire/framework.git",
-                "reference": "2478b3fafc4c7bda58bbd0e9ddfdd746182f54bc"
+                "url": "https://github.com/chrisdfr/framework.git",
+                "reference": "111af3e784894599ed65480e0ae51ecd0c5be5a6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/BlackFoxFire/framework/zipball/2478b3fafc4c7bda58bbd0e9ddfdd746182f54bc",
-                "reference": "2478b3fafc4c7bda58bbd0e9ddfdd746182f54bc",
+                "url": "https://api.github.com/repos/chrisdfr/framework/zipball/111af3e784894599ed65480e0ae51ecd0c5be5a6",
+                "reference": "111af3e784894599ed65480e0ae51ecd0c5be5a6",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2",
+                "php": ">=8.4",
                 "twig/twig": "^3.14"
             },
             "require-dev": {
                 "symfony/var-dumper": "^7.1"
             },
-            "type": "framework",
+            "type": "library",
             "autoload": {
                 "psr-4": {
-                    "Blackfox\\": "src/Blackfox/"
+                    "ChrisDfr\\Framework\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "MIT"
+                "LGPL-2.1-or-later"
             ],
             "authors": [
                 {
                     "name": "Christophe Dufour",
-                    "email": "blackfox@proximus.be"
+                    "email": "chrisdfr@proximus.be"
                 }
             ],
             "description": "Le framework Blackfox",
@@ -49,11 +49,10 @@
                 "framework"
             ],
             "support": {
-                "issues": "https://github.com/BlackFoxFire/framework/issues",
-                "source": "https://github.com/BlackFoxFire/framework/tree/v1.4.8"
+                "issues": "https://github.com/chrisdfr/framework/issues",
+                "source": "https://github.com/chrisdfr/framework/tree/v1.5.0"
             },
-            "time": "2025-06-11T17:56:05+00:00",
-            "published-time": "2025-06-11T18:01:08+00:00"
+            "time": "2026-11-28T13:14:52+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -124,8 +123,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-16T14:15:10+00:00",
-            "published-time": "2026-11-04T11:25:34+00:00"
+            "time": "2026-09-16T14:15:10+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -208,8 +206,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-10T16:19:22+00:00",
-            "published-time": "2026-04-26T14:44:50+00:00"
+            "time": "2026-04-10T16:19:22+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
@@ -294,21 +291,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00",
-            "published-time": "2026-10-28T10:07:45+00:00"
+            "time": "2026-10-28T09:35:49+00:00"
         },
         {
             "name": "twig/twig",
-            "version": "v3.30.0",
+            "version": "v3.31.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "8c737079b726af72ff8ef3c595be9f6a810ea1ef"
+                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8c737079b726af72ff8ef3c595be9f6a810ea1ef",
-                "reference": "8c737079b726af72ff8ef3c595be9f6a810ea1ef",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/6f6ec372231b53d1d564567a78beb8844cafa132",
+                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132",
                 "shasum": ""
             },
             "require": {
@@ -363,7 +359,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.30.0"
+                "source": "https://github.com/twigphp/Twig/tree/v3.31.1"
             },
             "funding": [
                 {
@@ -375,23 +371,22 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T13:20:01+00:00",
-            "published-time": "2026-09-25T13:20:14+00:00"
+            "time": "2026-11-24T12:48:40+00:00"
         }
     ],
     "packages-dev": [
         {
             "name": "symfony/var-dumper",
-            "version": "v7.4.22",
+            "version": "v7.4.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-dumper.git",
-                "reference": "6e6ff33ea8cf5df27f00a5561ebd5ee9bd7f1618"
+                "reference": "04112d9b77043f1ffb2d70d78aaf09c067c80079"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/6e6ff33ea8cf5df27f00a5561ebd5ee9bd7f1618",
-                "reference": "6e6ff33ea8cf5df27f00a5561ebd5ee9bd7f1618",
+                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/04112d9b77043f1ffb2d70d78aaf09c067c80079",
+                "reference": "04112d9b77043f1ffb2d70d78aaf09c067c80079",
                 "shasum": ""
             },
             "require": {
@@ -445,7 +440,7 @@
                 "dump"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-dumper/tree/v7.4.22"
+                "source": "https://github.com/symfony/var-dumper/tree/v7.4.24"
             },
             "funding": [
                 {
@@ -465,8 +460,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T21:04:04+00:00",
-            "published-time": "2026-10-28T18:20:00+00:00"
+            "time": "2026-11-12T10:19:45+00:00"
         }
     ],
     "aliases": [],
@@ -476,5 +470,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
